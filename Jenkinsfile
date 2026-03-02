@@ -9,6 +9,15 @@ pipeline {
 
     stages {
 
+        stage('Debug Environment') {
+            steps {
+                script {
+                    echo "BRANCH_NAME = ${env.BRANCH_NAME}"
+                }
+                sh 'printenv'
+            }
+        }
+        
         stage('Determine Environment') {
             steps {
                 script {
