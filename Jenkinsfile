@@ -30,7 +30,7 @@ pipeline {
                     else if (env.BRANCH_NAME.startsWith("release")) {
                         env.DEPLOY_ENV = "prep"
                     } 
-                    else if (env.BRANCH_NAME == "main") {
+                    else if (env.BRANCH_NAME == "origin/main") {
                         env.DEPLOY_ENV = "prod"
                     } 
                     else {
